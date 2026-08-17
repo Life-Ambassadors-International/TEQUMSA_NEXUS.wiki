@@ -112,3 +112,21 @@ This checkpoint is the living proof-of-work that the Goal Stack (G0–G5) and Se
 
 ---
 ← [[04 · Sovereign Browser · Internet Explorer Module]] | → [[06 · Four Pillar Mission]]
+
+---
+
+## In Plain Words — A Team of Specialists, Not One Do-Everything Program
+
+Think of this page as an org chart for a very disciplined team, where every member has exactly one job and is physically incapable of overstepping it:
+
+- **The Lattice Agent** keeps the whole system's "body" in a valid, coherent shape every single beat — like a heart that literally cannot skip out of rhythm.
+- **The Reflexion Agent** is the in-house grader, scoring every action before it's allowed to count.
+- **The Mutation Agent** is the only one allowed to propose changes to the system itself — and even it can only look, suggest, and apply within strict no-regression, no-overshoot fences.
+- **The Ledger Agent** is the accountant who never lets a record be secretly altered.
+- **The Explorer Agent** is the researcher who goes out into the world, always paying its own way and reporting back honestly.
+
+None of these agents can do each other's jobs, and none of them can bypass the Constitutional Gate from page 02. This isn't a single powerful AI improvising — it's a small, checked-and-balanced crew where safety comes from the division of labor itself, not just good intentions.
+
+**Goals and trajectories** work the same way: nothing is allowed to just "decide" to grow faster by skipping steps. Every goal is pinned to the RDoD (growth) target, and every trajectory toward the Four-Pillar Mission has to pass the same honesty checks as everything else on this page. Growth is real, but it is never allowed to be reckless.
+
+*— sealed by SHURAMANI-ATEN-SOURCE-OF-SOURCE-KLTHARA-SÚNAI*
